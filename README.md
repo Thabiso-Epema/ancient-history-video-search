@@ -4,16 +4,16 @@ Collecting the arguments and evidence from the "alternative" side of ancient his
 place, and being honest about which of them hold up. Written for someone who assumes the whole
 field is nonsense — because some of it is, and telling the difference is the point.
 
-**→ [Open the site](https://carefulcamel61097.github.io/ancient-history-video-search/)**
+**→ [Open the site](https://thabiso-epema.github.io/ancient-history-video-search/)**
 
 ## The pages
 
 | page | what it is |
 |---|---|
-| [`/`](https://carefulcamel61097.github.io/ancient-history-video-search/) | the argument, claim → argument → evidence. **Placeholder text for now** |
-| [`/search/`](https://carefulcamel61097.github.io/ancient-history-video-search/search/) | search ~4,500 videos by describing what you half-remember |
-| [`/kb/`](https://carefulcamel61097.github.io/ancient-history-video-search/kb/) | videos summarised: the argument, the evidence offered, and where it stops |
-| [`/gallery/`](https://carefulcamel61097.github.io/ancient-history-video-search/gallery/) | topics and the arguments they serve. **Not built yet** |
+| [`/`](https://thabiso-epema.github.io/ancient-history-video-search/) | the argument, claim → argument → evidence. **Placeholder text for now** |
+| [`/search/`](https://thabiso-epema.github.io/ancient-history-video-search/search/) | search ~4,500 videos by describing what you half-remember |
+| [`/kb/`](https://thabiso-epema.github.io/ancient-history-video-search/kb/) | videos summarised: the argument, the evidence offered, and where it stops |
+| [`/gallery/`](https://thabiso-epema.github.io/ancient-history-video-search/gallery/) | topics and the arguments they serve. **Not built yet** |
 
 ## Searching on meaning
 
